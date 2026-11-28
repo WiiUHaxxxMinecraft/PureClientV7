@@ -1,0 +1,12 @@
+Basically uhh go to your SD Card's root (probs C: mainly) and go inside the "wiiu" folder and place the folder you downloaded called "PureClientV7 MC" (Extract if needed) and place it inside the "apps" folder. Go to the Homebrew Launcher (Must use Pretendo DNS on Tiramisu) and look for the app. It's gonna load you to MC. Join a world to make the Client appear. I'm pretty sure you need to have a Japanese Wii U for it not to fail while joining world.
+
+
+
+
+_________        
+|        |       |         |       
+|        |       |         |       
+|---------       |         |       
+|                |         |       
+|                |         |       
+|                |_________|        reClient V7           (I'm not completing that s-word)
